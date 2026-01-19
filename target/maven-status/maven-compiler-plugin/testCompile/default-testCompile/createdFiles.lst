@@ -1,0 +1,11 @@
+stepDefinitions\HODStep.class
+stepDefinitions\SupervisorStep.class
+stepDefinitions\SPGCStep.class
+stepDefinitions\HooksDemoSteps.class
+stepDefinitions\AcademicOfficeStep.class
+stepDefinitions\StudentStep.class
+stepDefinitions\OldArolStep.class
+stepDefinitions\DPGCStep.class
+stepDefinitions\HooksStep.class
+stepDefinitions\WorkFlowStep.class
+testRunner\DPGCRunner.class

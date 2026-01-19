@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: testRunner.DPGCRunner
+-------------------------------------------------------------------------------
+Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 331.2 s -- in testRunner.DPGCRunner

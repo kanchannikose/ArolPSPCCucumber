@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="329.037" tests="27" skipped="0" failures="0" errors="0">
+<testcase classname="Academic Office Login to Arol and PSPC Report Navigation" name="Academic Office successful login and PSPC reports access" time="8.65">
+<system-out><![CDATA[
+Given the Academic Office user is on the login page.........................passed
+When the user enters a valid emailid and password...........................passed
+And click on Sign me in button..............................................passed
+Then the Academic Office user should be redirected to the dashboard.........passed
+And click on PSPC and check PSPC status.....................................passed
+And logout successfully.....................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to DPGC" name="&lt;department&gt; DPGC successful login and PSPC reports access - #1.1: EE DPGC successful login and PSPC reports access" time="11.993">
+<system-out><![CDATA[
+Given the DPGC user is on the login page....................................passed
+When the user enters a valid "dpgcee@iiti.ac.in" and "iiti@1234"............passed
+And Click on Sign me in button of a page....................................passed
+Then the DPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC..........................................................passed
+Then Successful logout from user............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to DPGC" name="&lt;department&gt; DPGC successful login and PSPC reports access - #1.2: Mechanical Engineering DPGC successful login and PSPC reports access" time="12.055">
+<system-out><![CDATA[
+Given the DPGC user is on the login page....................................passed
+When the user enters a valid "dpgcme@iiti.ac.in" and "iiti@1234"............passed
+And Click on Sign me in button of a page....................................passed
+Then the DPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC..........................................................passed
+Then Successful logout from user............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to DPGC" name="&lt;department&gt; DPGC successful login and PSPC reports access - #1.3: Biosciences and Biomedical Engineering DPGC successful login and PSPC reports access" time="11.595">
+<system-out><![CDATA[
+Given the DPGC user is on the login page....................................passed
+When the user enters a valid "dpgcbsbe@iiti.ac.in" and "iiti@1234"..........passed
+And Click on Sign me in button of a page....................................passed
+Then the DPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC..........................................................passed
+Then Successful logout from user............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to DPGC" name="&lt;department&gt; DPGC successful login and PSPC reports access - #1.4: Physics DPGC successful login and PSPC reports access" time="11.991">
+<system-out><![CDATA[
+Given the DPGC user is on the login page....................................passed
+When the user enters a valid "dpgcphy@iiti.ac.in" and "iiti@1234"...........passed
+And Click on Sign me in button of a page....................................passed
+Then the DPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC..........................................................passed
+Then Successful logout from user............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to DPGC" name="&lt;department&gt; DPGC successful login and PSPC reports access - #1.5: MATHS DPGC successful login and PSPC reports access" time="11.965">
+<system-out><![CDATA[
+Given the DPGC user is on the login page....................................passed
+When the user enters a valid "dpgcmaths@iiti.ac.in" and "iiti@1234".........passed
+And Click on Sign me in button of a page....................................passed
+Then the DPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC..........................................................passed
+Then Successful logout from user............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to DPGC" name="&lt;department&gt; DPGC successful login and PSPC reports access - #1.6: Civil Engineering DPGC successful login and PSPC reports access" time="11.595">
+<system-out><![CDATA[
+Given the DPGC user is on the login page....................................passed
+When the user enters a valid "ce_dpgcc@iiti.ac.in" and "iiti@1234"..........passed
+And Click on Sign me in button of a page....................................passed
+Then the DPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC..........................................................passed
+Then Successful logout from user............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to DPGC" name="&lt;department&gt; DPGC successful login and PSPC reports access - #1.7: Computer Science and Engineering DPGC successful login and PSPC reports access" time="11.986">
+<system-out><![CDATA[
+Given the DPGC user is on the login page....................................passed
+When the user enters a valid "dpgccse@iiti.ac.in" and "iiti@1234"...........passed
+And Click on Sign me in button of a page....................................passed
+Then the DPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC..........................................................passed
+Then Successful logout from user............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to DPGC" name="&lt;department&gt; DPGC successful login and PSPC reports access - #1.8: Metallurgical Engineering and Materials Science DPGC successful login and PSPC reports access" time="11.965">
+<system-out><![CDATA[
+Given the DPGC user is on the login page....................................passed
+When the user enters a valid "dpgcmems@iiti.ac.in" and "iiti@1234"..........passed
+And Click on Sign me in button of a page....................................passed
+Then the DPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC..........................................................passed
+Then Successful logout from user............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="HOD Login and PSPC Report Navigation" name="&lt;department&gt; HOD successful login and PSPC reports access - #1.1: Civil Engineering HOD successful login and PSPC reports access" time="12.14">
+<system-out><![CDATA[
+Given HOD user is on AROL login page........................................passed
+When HOD enters credentials "hodce@iiti.ac.in" and "iiti@1234"..............passed
+And HOD clicks Sign me in button............................................passed
+And dashboard window is maximized...........................................passed
+And HOD navigates to PSPC section...........................................passed
+And HOD clicks Latest PSPC Report...........................................passed
+And HOD waits for report to load............................................passed
+Then HOD can access Recommended PSPC Report.................................passed
+Then Logout of the application successfully.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="HOD Login and PSPC Report Navigation" name="&lt;department&gt; HOD successful login and PSPC reports access - #1.2: Humanities and Social Sciences HOD successful login and PSPC reports access" time="12.432">
+<system-out><![CDATA[
+Given HOD user is on AROL login page........................................passed
+When HOD enters credentials "hosh@iiti.ac.in" and "iiti@1234"...............passed
+And HOD clicks Sign me in button............................................passed
+And dashboard window is maximized...........................................passed
+And HOD navigates to PSPC section...........................................passed
+And HOD clicks Latest PSPC Report...........................................passed
+And HOD waits for report to load............................................passed
+Then HOD can access Recommended PSPC Report.................................passed
+Then Logout of the application successfully.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="HOD Login and PSPC Report Navigation" name="&lt;department&gt; HOD successful login and PSPC reports access - #1.3: Mechanical Engineering HOD successful login and PSPC reports access" time="13.076">
+<system-out><![CDATA[
+Given HOD user is on AROL login page........................................passed
+When HOD enters credentials "hodme@iiti.ac.in" and "iiti@1234"..............passed
+And HOD clicks Sign me in button............................................passed
+And dashboard window is maximized...........................................passed
+And HOD navigates to PSPC section...........................................passed
+And HOD clicks Latest PSPC Report...........................................passed
+And HOD waits for report to load............................................passed
+Then HOD can access Recommended PSPC Report.................................passed
+Then Logout of the application successfully.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="HOD Login and PSPC Report Navigation" name="&lt;department&gt; HOD successful login and PSPC reports access - #1.4: Biosciences and Biomedical Engineering HOD successful login and PSPC reports access" time="12.526">
+<system-out><![CDATA[
+Given HOD user is on AROL login page........................................passed
+When HOD enters credentials "hodbsbe@iiti.ac.in" and "iiti@1234"............passed
+And HOD clicks Sign me in button............................................passed
+And dashboard window is maximized...........................................passed
+And HOD navigates to PSPC section...........................................passed
+And HOD clicks Latest PSPC Report...........................................passed
+And HOD waits for report to load............................................passed
+Then HOD can access Recommended PSPC Report.................................passed
+Then Logout of the application successfully.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="HOD Login and PSPC Report Navigation" name="&lt;department&gt; HOD successful login and PSPC reports access - #1.5: Computer Science and Engineering HOD successful login and PSPC reports access" time="12.116">
+<system-out><![CDATA[
+Given HOD user is on AROL login page........................................passed
+When HOD enters credentials "hodcse@iiti.ac.in" and "iiti@1234".............passed
+And HOD clicks Sign me in button............................................passed
+And dashboard window is maximized...........................................passed
+And HOD navigates to PSPC section...........................................passed
+And HOD clicks Latest PSPC Report...........................................passed
+And HOD waits for report to load............................................passed
+Then HOD can access Recommended PSPC Report.................................passed
+Then Logout of the application successfully.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="HOD Login and PSPC Report Navigation" name="&lt;department&gt; HOD successful login and PSPC reports access - #1.6: Metallurgical Engineering and Materials Science HOD successful login and PSPC reports access" time="13.193">
+<system-out><![CDATA[
+Given HOD user is on AROL login page........................................passed
+When HOD enters credentials "hodmems@iiti.ac.in" and "iiti@1234"............passed
+And HOD clicks Sign me in button............................................passed
+And dashboard window is maximized...........................................passed
+And HOD navigates to PSPC section...........................................passed
+And HOD clicks Latest PSPC Report...........................................passed
+And HOD waits for report to load............................................passed
+Then HOD can access Recommended PSPC Report.................................passed
+Then Logout of the application successfully.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="HOD Login and PSPC Report Navigation" name="&lt;department&gt; HOD successful login and PSPC reports access - #1.7: Mathematics HOD successful login and PSPC reports access" time="12.497">
+<system-out><![CDATA[
+Given HOD user is on AROL login page........................................passed
+When HOD enters credentials "hodmaths@iiti.ac.in" and "iiti@1234"...........passed
+And HOD clicks Sign me in button............................................passed
+And dashboard window is maximized...........................................passed
+And HOD navigates to PSPC section...........................................passed
+And HOD clicks Latest PSPC Report...........................................passed
+And HOD waits for report to load............................................passed
+Then HOD can access Recommended PSPC Report.................................passed
+Then Logout of the application successfully.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="AROL Portal Hooks Demo" name="s" time="0.784">
+<system-out><![CDATA[
+Given browser setup.........................................................passed
+When User inside before step................................................passed
+And User outside before step................................................passed
+Then User inside tear down..................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to Old Arol" name="login to old Arol with valid credentials" time="9.592">
+<system-out><![CDATA[
+Given User is on the login page.............................................passed
+When User enters Username and Password......................................passed
+And Clicks on the login button..............................................passed
+Then User should be redirected to the dashboard.............................passed
+Then Click on other and select All PSPC status..............................passed
+And Check Student list......................................................passed
+Then Logout successfully from old Arol......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to SPGC" name="SPGC successful login and PSPC reports access" time="20.624">
+<system-out><![CDATA[
+Given the SPGC user is on the login page....................................passed
+When the user enters a valid email and password.............................passed
+And Click on Sign me in button..............................................passed
+Then the SPGC user should be redirected to the dashboard....................passed
+Then Click on PSPC and check PSPC status....................................passed
+Then Logout successfully....................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Students Login to Arol" name="&lt;department&gt; Student successful login and dashboard access - #1.1: EE Student successful login and dashboard access" time="10.539">
+<system-out><![CDATA[
+Given Student  is on the login page.........................................passed
+When Student enters a valid "phd2401102004@iiti.ac.in" and "iiti@1234"......passed
+And Student clicks on Sign me in button.....................................passed
+Then It should be redirected to dashboard...................................passed
+And Verifies PSPC reports section is accessible.............................passed
+Then Student performs successful logout.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Students Login to Arol" name="&lt;department&gt; Student successful login and dashboard access - #1.2: EE Student successful login and dashboard access" time="31.107">
+<system-out><![CDATA[
+Given Student  is on the login page.........................................passed
+When Student enters a valid "phd2401202015@iiti.ac.in" and "iiti@1234"......passed
+And Student clicks on Sign me in button.....................................passed
+Then It should be redirected to dashboard...................................passed
+And Verifies PSPC reports section is accessible.............................passed
+Then Student performs successful logout.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Students Login to Arol" name="&lt;department&gt; Student successful login and dashboard access - #1.3: EE Student successful login and dashboard access" time="10.147">
+<system-out><![CDATA[
+Given Student  is on the login page.........................................passed
+When Student enters a valid "phd2401202014@iiti.ac.in" and "iiti@1234"......passed
+And Student clicks on Sign me in button.....................................passed
+Then It should be redirected to dashboard...................................passed
+And Verifies PSPC reports section is accessible.............................passed
+Then Student performs successful logout.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Supervisor Login and PSPC Report Navigation" name="Supervisor successful login and PSPC report access - #1.1" time="10.743">
+<system-out><![CDATA[
+Given User is on AROL login page............................................passed
+When Supervisor enters credentials "neminath@iiti.ac.in" and "iiti@1234"....passed
+And Supervisor clicks Sign me in button.....................................passed
+And Supervisor navigates to PSPC section....................................passed
+And Supervisor check Latest PSPC Report.....................................passed
+Then Supervisor can access Recommended PSPC Report..........................passed
+Then Supervisor logs out of the application successfully....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Supervisor Login and PSPC Report Navigation" name="Supervisor successful login and PSPC report access - #1.2" time="10.764">
+<system-out><![CDATA[
+Given User is on AROL login page............................................passed
+When Supervisor enters credentials "kvivek@iiti.ac.in" and "iiti@1234"......passed
+And Supervisor clicks Sign me in button.....................................passed
+And Supervisor navigates to PSPC section....................................passed
+And Supervisor check Latest PSPC Report.....................................passed
+Then Supervisor can access Recommended PSPC Report..........................passed
+Then Supervisor logs out of the application successfully....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Supervisor Login and PSPC Report Navigation" name="Supervisor successful login and PSPC report access - #1.3" time="10.781">
+<system-out><![CDATA[
+Given User is on AROL login page............................................passed
+When Supervisor enters credentials "mkgoyal@iiti.ac.in" and "iiti@1234".....passed
+And Supervisor clicks Sign me in button.....................................passed
+And Supervisor navigates to PSPC section....................................passed
+And Supervisor check Latest PSPC Report.....................................passed
+Then Supervisor can access Recommended PSPC Report..........................passed
+Then Supervisor logs out of the application successfully....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Supervisor Login and PSPC Report Navigation" name="Supervisor successful login and PSPC report access - #1.4" time="10.811">
+<system-out><![CDATA[
+Given User is on AROL login page............................................passed
+When Supervisor enters credentials "kcpradhan@iiti.ac.in" and "iiti@1234"...passed
+And Supervisor clicks Sign me in button.....................................passed
+And Supervisor navigates to PSPC section....................................passed
+And Supervisor check Latest PSPC Report.....................................passed
+Then Supervisor can access Recommended PSPC Report..........................passed
+Then Supervisor logs out of the application successfully....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Supervisor Login and PSPC Report Navigation" name="Supervisor successful login and PSPC report access - #1.5" time="11.141">
+<system-out><![CDATA[
+Given User is on AROL login page............................................passed
+When Supervisor enters credentials "thapasya@iiti.ac.in" and "iiti@1234"....passed
+And Supervisor clicks Sign me in button.....................................passed
+And Supervisor navigates to PSPC section....................................passed
+And Supervisor check Latest PSPC Report.....................................passed
+Then Supervisor can access Recommended PSPC Report..........................passed
+Then Supervisor logs out of the application successfully....................passed
+]]></system-out>
+</testcase>
+</testsuite>
